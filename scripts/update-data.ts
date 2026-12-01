@@ -10,9 +10,14 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 import { APPROACH, INSTRUMENT, STATUS, type Jurisdiction } from '../src/types.ts';
 
-const MODEL = 'claude-opus-5-5';
-// Opus 5.5 list prices, for the cost line in the summary ($ per token; web search is $10 per 1,000).
-const PRICE = { input: 4 / 1e6, output: 20 / 1e6, search: 10 / 1e3 };
+// ponytail: all projects share a US$10/month budget; Sonnet runs ~US$2–4 here. claude-haiku-5-5
+// (~US$1) to save, claude-opus-5-5 (~US$5–10) if the reviews fall short and the budget grows.
+const MODEL = 'claude-sonnet-5-5';
+// Stop reviewing once a run's estimated cost reaches this; the rest keep their entries for next month.
+const BUDGET = 4;
+// Sonnet 5.5 list prices ($ per token); web search is $10 per 1,000.
+const price = (u: Anthropic.Beta.BetaUsage) =>
+  (u.input_tokens * 2) / 1e6 + (u.output_tokens * 10) / 1e6 + ((u.server_tool_use?.web_search_requests ?? 0) * 10) / 1e3;
 const DATA = new URL('../src/data.json', import.meta.url);
 const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Argentina/Buenos_Aires' });
 
@@ -72,8 +77,8 @@ async function review(j: Jurisdiction): Promise<{ review: Review; usage: Anthrop
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
       system: SYSTEM,
-      tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 10 }],
-      output_config: { effort: 'high', format: betaZodOutputFormat(Review) },
+      tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 8 }],
+      output_config: { effort: 'medium', format: betaZodOutputFormat(Review) },
       messages,
     });
     usage.push(res.usage);
@@ -97,12 +102,14 @@ let cost = 0;
 
 for (const [i, j] of data.entries()) {
   if (only.length && !only.includes(j.id)) continue;
+  if (cost >= BUDGET) {
+    failed.push(`- **${j.name}**: no se revisó, se alcanzó el tope de US$${BUDGET} de esta corrida`);
+    continue;
+  }
   console.log(`${j.name}…`);
   try {
     const { review: r, usage } = await review(j);
-    for (const u of usage) {
-      cost += u.input_tokens * PRICE.input + u.output_tokens * PRICE.output + (u.server_tool_use?.web_search_requests ?? 0) * PRICE.search;
-    }
+    for (const u of usage) cost += price(u);
     // Unchanged entries keep their text as is (no silent rewording); changed ones go back to
     // unreviewed until Santiago checks them.
     data[i] = r.changed ? { ...j, ...(r.entry as Partial<Jurisdiction>), checked: today, reviewed: false } : { ...j, checked: today };
