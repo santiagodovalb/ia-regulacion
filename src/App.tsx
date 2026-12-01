@@ -72,6 +72,11 @@ export default function App() {
             <p className="lead">
               Cómo están regulando la inteligencia artificial los países de América Latina, comparados con la Unión
               Europea, Estados Unidos y China.
+              {latest && (
+                <span className="updated">
+                  Se actualiza el 1 de cada mes · <strong>última: {fmtDay(latest)}</strong>
+                </span>
+              )}
             </p>
           </div>
           <Globe data={data} onSelect={focus} />
@@ -215,7 +220,6 @@ export default function App() {
           normas sectoriales). El enfoque es el del instrumento principal o del proyecto más avanzado. “Propuesto” indica
           que la medida figura en un proyecto, no en una norma vigente.
         </p>
-        {latest && <p>Última revisión: {fmtDay(latest)}.</p>}
       </footer>
     </main>
   );
