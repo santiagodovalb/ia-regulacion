@@ -39,7 +39,7 @@
       "Según Infobae (11/09/2026), el capítulo de sociedades automatizadas perdió apoyos en el Senado. Al 13/11/2026 la ficha oficial no registra dictamen."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -55,25 +55,27 @@
         "name": "Projeto de Lei n° 2338, de 2023 – Dispõe sobre o uso da Inteligência Artificial",
         "type": "proyecto",
         "date": "2023-05",
-        "status": "Aprobado por el Senado el 10 dic. 2024 (sustitutivo del relator Eduardo Gomes) y enviado a la Cámara el 17 mar. 2025. En la Cámara está \"Aguardando Parecer do Relator\" (Aguinaldo Ribeiro) en la Comisión Especial, sin dictamen ni votación al 12 nov. 2026",
+        "status": "Aprobado por el Senado el 10 dic. 2024 (sustitutivo del relator Eduardo Gomes) y enviado a la Cámara el 17 mar. 2025. El 16 dic. 2026 el Plenario de la Cámara aprobó la urgencia y el relator Aguinaldo Ribeiro presentó un nuevo sustitutivo (Ley General de IA, LGIA). El mérito no se votó: la sesión se cerró sin tratarlo",
         "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
       }
     ],
-    "summary": "Brasil no tiene una ley general de IA vigente, pero tiene el proyecto más avanzado de la región: el PL 2338/2023, aprobado por el Senado en diciembre de 2024. El texto sigue un modelo de riesgos inspirado en la UE, con usos de \"riesgo excesivo\" prohibidos, obligaciones para la IA generativa y un sistema de gobernanza coordinado por la ANPD. Desde marzo de 2025 espera el dictamen del relator en una comisión especial de la Cámara de Diputados, y si la Cámara lo modifica debe volver al Senado.",
+    "summary": "Brasil no tiene una ley general de IA vigente, pero tiene el proyecto más avanzado de la región: el PL 2338/2023, aprobado por el Senado en diciembre de 2024. El texto sigue un modelo de riesgos inspirado en la UE, con usos de \"riesgo excesivo\" prohibidos, obligaciones para la IA generativa y un sistema de gobernanza coordinado por la ANPD. En la Cámara de Diputados, el 16 de diciembre de 2026 se aprobó la urgencia y el relator presentó un nuevo sustitutivo en el Plenario, que todavía no se votó. Si la Cámara lo modifica, debe volver al Senado.",
     "sources": [
       "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+      "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&amp=&filename=Tramitacao-435-PL-2338-2023",
       "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
       "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/especiais/57a-legislatura/comissao-especial-sobre-inteligencia-artificial-pl-2338-23/outros-documentos/apresentacao-do-pl-2338-23",
       "https://teletime.com.br/10/12/2024/pl-que-regula-ia-no-brasil-e-aprovado-no-senado/",
-      "https://tyna.com.br/pl-2338/"
+      "https://tozzinifreire.com.br/publicacoes/boletins/pl-2338-2023-regulamentacao-inteligencia-artificial/"
     ],
     "uncertain": [
-      "El detalle de prohibiciones (art. 13, riesgo excesivo) y de obligaciones para IA generativa (identificar contenido sintético, evaluación preliminar, documentación en caso de riesgo sistémico) sale de la presentación oficial de la Comisión Especial de la Cámara. No leí el autógrafo completo del Senado.",
-      "Según la prensa (no verificado en fuente oficial), en diciembre de 2025 el gobierno envió un proyecto separado sobre la estructura de gobernanza (SIA) para corregir un vicio de iniciativa, y ese proyecto se incorporaría al PL 2338. Eso podría cambiar el rol de la ANPD.",
-      "Fuentes secundarias indican que el relator postergó la votación hasta después de las elecciones de octubre de 2026. La ficha oficial al 12/11/2026 solo muestra apensamientos de otros proyectos."
+      "El detalle de prohibiciones (art. 13, riesgo excesivo) y de obligaciones para IA generativa sale de la presentación oficial de la Comisión Especial sobre el texto del Senado. No leí el autógrafo completo del Senado ni el nuevo sustitutivo de diciembre de 2026.",
+      "Un estudio jurídico (Tozzini Freire) indica que el nuevo sustitutivo rediseña el regulador y amplía el alto riesgo, pero no verifiqué en el texto oficial si la ANPD sigue como autoridad coordinadora. El campo de autoridad refleja el texto del Senado.",
+      "Según la prensa (no verificado en fuente oficial), en diciembre de 2025 el gobierno envió un proyecto separado sobre la estructura de gobernanza (SIA) para corregir un vicio de iniciativa, y se incorporaría al PL 2338.",
+      "Según un estudio jurídico, se espera votar el mérito antes del receso parlamentario; no hay fecha confirmada en fuente oficial."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -83,36 +85,39 @@
     "approach": "riesgos",
     "prohibitions": "propuesto",
     "genai": "propuesto",
-    "authority": "Propuesto (texto despachado por la Cámara): la Agencia de Protección de Datos Personales (creada por la Ley 21.719) aplicaría las sanciones. El Ejecutivo anunció una indicación sustitutiva que repartiría funciones entre agencias existentes, coordinadas por el Ministerio de Ciencia",
+    "authority": "Propuesto (texto despachado por la Cámara): la Agencia de Protección de Datos Personales (creada por la Ley 21.719) aplicaría las sanciones. La indicación sustitutiva del Ejecutivo (4 dic. 2026) repartiría la fiscalización entre las autoridades sectoriales que ya existen; todavía no fue votada",
     "instruments": [
       {
         "name": "Proyecto de ley que regula los sistemas de inteligencia artificial (Boletín N° 16.821-19, refundido con el Boletín N° 15.869-19)",
         "type": "proyecto",
         "date": "2024-05",
-        "status": "Aprobado por la Cámara de Diputadas y Diputados y enviado al Senado en oct. 2025. La Comisión de Desafíos del Futuro del Senado lo aprobó en general el 26 oct. 2026 y pasa a la Sala (segundo trámite)",
+        "status": "Aprobado por la Cámara de Diputadas y Diputados y enviado al Senado en oct. 2025. La Sala del Senado lo aprobó en general el 22 dic. 2026 (34 votos a favor, 4 abstenciones) y volvió a la Comisión de Desafíos del Futuro para la discusión en particular. Plazo para indicaciones: 8 ene. 2027. El Ejecutivo presentó el 4 dic. 2026 una indicación sustitutiva que elimina los niveles de riesgo y propone una ley marco",
         "url": "https://www.minciencia.gob.cl/noticias/proyecto-que-regula-usos-de-la-inteligencia-artificial-avanza-al-senado/"
       }
     ],
-    "summary": "Chile no tiene una ley de IA vigente, pero su proyecto, basado en niveles de riesgo, ya fue aprobado por la Cámara de Diputadas y Diputados y está en segundo trámite en el Senado. El 26 de octubre de 2026 la Comisión de Desafíos del Futuro lo aprobó en general y lo envió a la Sala. El Ejecutivo anunció cambios de fondo sobre la institucionalidad y las sanciones.",
+    "summary": "Chile no tiene una ley de IA vigente. El proyecto, basado en niveles de riesgo, fue aprobado por la Cámara de Diputadas y Diputados y el 22 de diciembre de 2026 la Sala del Senado lo aprobó en general. Ahora se discute en particular en la Comisión de Desafíos del Futuro, con plazo de indicaciones hasta el 8 de enero de 2027. El Ejecutivo presentó una indicación sustitutiva que sacaría los niveles de riesgo y propone una ley marco, y las indicaciones se harán sobre ese texto.",
     "sources": [
       "https://www.minciencia.gob.cl/noticias/proyecto-que-regula-usos-de-la-inteligencia-artificial-avanza-al-senado/",
       "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=ultimos_vistos",
+      "https://www.df.cl/df-lab/tech-empresas/senado-aprueba-idea-de-legislar-el-proyecto-de-ley-que-regula-los-sistemas",
+      "https://www.zoomtecnologico.com/2026/12/30/ley-de-inteligencia-artificial-2/",
       "https://fundacionprogresa.cl/ley-inteligencia-artificial-chile/"
     ],
     "uncertain": [
-      "Las páginas de senado.cl y camara.cl devolvieron 403, así que no pude abrir la ficha oficial de tramitación ni el texto despachado por la Cámara.",
-      "La lista de prohibiciones de riesgo inaceptable (reconocimiento de emociones en trabajo y escuela, identificación biométrica remota en tiempo real en espacios públicos con excepciones, scraping facial, puntuación social, entre otras), las obligaciones de transparencia para contenido generado por IA y el rol de la Agencia de Protección de Datos salen de un análisis secundario (Fundación Progresa) y no de la fuente oficial.",
-      "Según esa misma fuente, el plazo para indicaciones propuesto es el 4 dic. 2026 (pendiente de ratificación por la Sala), y el Ejecutivo bajó la urgencia a \"simple\" el 1 sep. 2026. La indicación sustitutiva anunciada podría eliminar las sanciones propias de la ley y cambiar la autoridad."
+      "No pude abrir las fichas oficiales de senado.cl y camara.cl; la aprobación en general del 22 dic. 2026, la fecha del 8 ene. 2027 y el contenido de la indicación sustitutiva salen de prensa (DF, Zoom Tecnológico, KCH Comunicación) y no de una fuente oficial.",
+      "Un medio (Anna Lagos, Substack) dice que el Senado eliminó los niveles de riesgo, las prohibiciones y las sanciones. Según DF, eso está en la indicación sustitutiva, que se discutirá en particular y todavía no fue votada. Por eso el enfoque, las prohibiciones y la IA generativa se mantienen como propuestos según el texto de la Cámara.",
+      "La lista de prohibiciones de riesgo inaceptable, las obligaciones de transparencia para contenido generado por IA y el rol de la Agencia de Protección de Datos salen de un análisis secundario (Fundación Progresa) y no de la fuente oficial.",
+      "Según Zoom Tecnológico, el proyecto se tramita con discusión inmediata y la vigencia plena de la Ley 21.719 y su Agencia quedó fijada para el 15 oct. 2027 tras la Ley 21.855 (nov. 2026). No lo confirmé en una fuente oficial."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
     "id": "mexico",
     "name": "México",
     "status": "proyectos",
-    "approach": "principios",
+    "approach": "riesgos",
     "prohibitions": "propuesto",
     "genai": "propuesto",
     "authority": "Ninguna en vigor. Las iniciativas proponen distintos órganos; según la prensa, el borrador de la comisión de IA del Senado crearía una Autoridad Nacional de IA (no verificado en fuente oficial)",
@@ -132,22 +137,25 @@
         "url": "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5145594_20260929_1788971726.pdf"
       }
     ],
-    "summary": "México no tiene una ley general de inteligencia artificial, y ninguna de las decenas de iniciativas presentadas en la LXVI Legislatura fue aprobada por alguna de las cámaras. Varias propuestas plantean primero reformar el artículo 73 de la Constitución para darle al Congreso facultades expresas en la materia. En el Ejecutivo rigen los Principios de Chapultepec (enero de 2026), un marco ético no vinculante.",
+    "summary": "México no tiene una ley general de inteligencia artificial, y ninguna de las decenas de iniciativas presentadas en la LXVI Legislatura fue aprobada por alguna de las cámaras. En diciembre de 2026 la comisión de IA del Senado presentó una iniciativa plural de Ley General, basada en riesgos, que todavía no tiene dictamen. Varias propuestas plantean primero reformar el artículo 73 de la Constitución para darle al Congreso facultades expresas en la materia. En el Ejecutivo rigen los Principios de Chapultepec (enero de 2026), un marco ético no vinculante.",
     "sources": [
       "http://sil.gobernacion.gob.mx/Archivos/Documentos/2026/09/asun_5145594_20260929_1788971726.pdf",
       "https://www.secihti.mx/wp-content/uploads/2026/01/Comunicado_conjunto_Secihti_ATDT_IA_29012026.pdf",
-      "https://www.elobservador.com.uy/estados-unidos/america-latina/mexico-prepara-su-primera-ley-regular-la-ia-que-contempla-penas-prision-practicas-prohibidas-n6041618",
+      "https://mayacomunicacion.com.mx/senado-presenta-iniciativa-de-ley-para-regular-la-inteligencia-artificial/",
+      "https://www.debate.com.mx/tecnologia/ley-general-de-ia-en-mexico-que-propone-el-congreso-y-el-candado-constitucional-20261221-0063.html",
       "https://www.itsitio.com/mx/inteligencia-artificial/regulacion-de-ia-en-mexico-todavia-no-hay-una-ley-general-pero-las-reglas-ya-avanzan-por-sectores/",
       "https://www.gtlaw.com/ar/insights/2026/9/plan-nacional-de-inteligencia-artificial"
     ],
     "uncertain": [
-      "No hay un proyecto líder claro. La comisión de IA del Senado (presidida por Rolando Zapata Bello) anunció en abril de 2026 una \"Ley General para Regular y Fomentar el Uso de la IA\" con prácticas prohibidas (deepfakes sexuales sin consentimiento, manipulación electoral, vigilancia masiva sin base legal) y una Autoridad Nacional de IA. No pude confirmar en fuente oficial que se haya presentado formalmente. Los campos prohibitions y genai = \"propuesto\" se basan en ese borrador y en iniciativas como la de Monreal (2024), que incluía transparencia de contenido sintético.",
+      "La iniciativa de Ley General para Regular y Fomentar el Uso de la IA, publicada en la Gaceta del Senado el 10 de diciembre de 2026, figura solo en prensa. No pude abrir la Gaceta ni encontrar una URL oficial, así que no la cargué como instrumento. Según la prensa, tiene obligaciones para sistemas de alto riesgo, ocho aplicaciones prohibidas, reglas para modelos fundacionales y neuroderechos. Falta confirmarlo en la fuente oficial, igual que la autoridad que crearía.",
+      "La prensa informa que la presidenta Sheinbaum anunció el 3 de diciembre de 2026 foros en 2027 para discutir la regulación de la IA. No encontré la fuente oficial.",
+      "Según la prensa, la aprobación de la iniciativa depende de reformar antes el artículo 73 de la Constitución. No lo verifiqué en fuente oficial.",
       "Las páginas de comunicacionsocial.senado.gob.mx (403) y la Gaceta de Diputados (conexión rechazada) no se pudieron abrir.",
       "Según fuentes secundarias, la ATDT publicó un Plan Nacional de IA en abril de 2026 que no es vinculante. No encontré la URL oficial.",
       "No verifiqué el estado de las reformas sectoriales (telecomunicaciones, trabajo, Código Penal) que mencionan contenido sintético."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -196,7 +204,7 @@
       "Se consideró que la Ley 2502 de 2025 (agravante penal) no equivale a obligaciones de etiquetado para IA generativa, por eso genai = \"propuesto\"."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -250,7 +258,7 @@
       "Según la diaria (29/10/2026), Uruguay firmó el Convenio Marco del Consejo de Europa sobre IA el 2 sep. 2025, y en marzo de 2026 el Ejecutivo dijo que no preveía enviar el proyecto de ley de IA. No lo verifiqué en fuente oficial."
     ],
     "region": "latam",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -289,7 +297,7 @@
       "Según ActuIA, los sistemas de alto riesgo usados por autoridades públicas tienen plazo hasta el 2 ago. 2030. No lo verifiqué en fuente primaria."
     ],
     "region": "referencia",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -351,7 +359,7 @@
       "No pude abrir la ficha oficial de la SB 53 de California en leginfo.legislature.ca.gov (error 403). La fecha de firma (29 sep. 2025) y la entrada en vigor (1 ene. 2026) salen de un análisis del estudio jurídico Morrison & Foerster."
     ],
     "region": "referencia",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   },
   {
@@ -399,7 +407,7 @@
       "Marqué 'prohibitions' como 'si' por dos motivos. Las medidas de IA antropomórfica prohíben ofrecer a menores servicios de vínculos íntimos virtuales, como parejas o familiares virtuales. Este detalle sale del resumen de búsqueda y no lo verifiqué en el articulado. Además, las medidas de IA generativa prohíben ciertos contenidos. No es un régimen de prohibiciones por riesgo como el europeo."
     ],
     "region": "referencia",
-    "checked": "2026-11-13",
+    "checked": "2027-01-01",
     "reviewed": false
   }
 ]
